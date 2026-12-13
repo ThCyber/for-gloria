@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f3fd1">
+<title>To Gloria 💌</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Ma+Shan+Zheng&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-screen-webfont@1.7.0/style.css">
+<style>
+:root{--blue:#1f3fd1;--blue2:#16309f;--paper:#fbf8f2;--ink:#23222b;--mute:#6d6a74;--red:#ff5b3a;--a:#3cb043;--line:#e8e2d6}
+@media (prefers-color-scheme:dark){:root{--blue:#1735b8;--blue2:#0e2380;--paper:#1c1d27;--ink:#ece9f1;--mute:#a19daa;--line:#2d2e3b}}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--blue);color:var(--ink);font:17.5px/1.95 "LXGW WenKai Screen","Kaiti SC","STKaiti","KaiTi",serif;overflow-x:clip}
+.hand{font-family:"Ma Shan Zheng","Kaiti SC",cursive;font-weight:400}
+.latin{font-family:"Caveat",cursive}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#cover{position:fixed;inset:0;z-index:10;background:var(--blue);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:calc(env(safe-area-inset-top) + 28px) 24px calc(env(safe-area-inset-bottom) + 32px);transition:transform .9s cubic-bezier(.7,0,.2,1) .55s}
+#cover.gone{transform:translateY(-105%)}
+.toast{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.12);border-radius:999px;padding:8px 16px 8px 8px;font-size:14px;line-height:1.3;animation:drop .7s ease-out both}
+.toast i{width:28px;height:28px;border-radius:50%;background:var(--a);display:grid;place-items:center;font-style:normal;font-weight:700;font-family:system-ui,sans-serif;font-size:14px}
+@keyframes drop{from{transform:translateY(-30px);opacity:0}}
+.mid{display:flex;flex-direction:column;align-items:center;gap:6px;width:100%}
+.mid h1{margin:0;font-size:clamp(64px,20vw,112px);line-height:.95;letter-spacing:.01em}
+.mid .cn{font-size:clamp(24px,7vw,34px);opacity:.85;margin-top:2px}
+.env{width:min(78vw,320px);margin-top:26px;animation:float 3.4s ease-in-out infinite;filter:drop-shadow(0 22px 26px rgba(0,0,30,.35))}
+.env svg{display:block;width:100%;height:auto;overflow:visible}
+#flap{transform-origin:50% 0;transition:transform .55s ease-in;transform-box:fill-box}
+#cover.gone #flap{transform:scaleY(-1)}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-10px) rotate(-1deg)}}
+.press{display:flex;flex-direction:column;align-items:center;gap:10px}
+#abtn{width:76px;height:76px;border-radius:50%;border:0;background:var(--a);color:#fff;font:700 34px/1 system-ui,-apple-system,sans-serif;cursor:pointer;box-shadow:0 6px 0 #23802a,0 10px 24px rgba(0,0,0,.3);animation:pulse 1.8s ease-in-out infinite;touch-action:manipulation}
+#abtn:active{transform:translateY(5px);box-shadow:0 1px 0 #23802a,0 4px 10px rgba(0,0,0,.3)}
+#abtn:focus-visible{outline:3px solid #fff;outline-offset:5px}
+@keyframes pulse{0%,100%{scale:1}50%{scale:1.06}}
+.press span{font-size:15px;opacity:.8}
+@media (max-height:620px){.env{width:min(60vw,240px);margin-top:12px}.mid h1{font-size:58px}}
+</style>
+<div id="cover">
+  <div class="toast"><i>A</i><span>1 条新消息 · 来自 蔡恩光</span></div>
+  <div class="mid">
+    <h1 class="latin">To Gloria</h1>
+    <div class="cn hand">给 siu 捞捞</div>
+    <div class="env" aria-hidden="true">
+      <svg viewBox="0 0 300 200">
+        <rect x="0" y="0" width="300" height="200" rx="12" fill="#fbf8f2"/>
+        <path d="M0 200 L120 95 M300 200 L180 95" stroke="#e3dccd" stroke-width="3"/>
+        <path id="flap" d="M6 4 Q150 128 294 4 Z" fill="#f1ebdf" stroke="#e3dccd" stroke-width="2"/>
+        <circle cx="150" cy="104" r="26" fill="#ff5b3a"/>
+        <path fill="#fff" d="M150 117s-12-7.4-15.4-14.7c-2.4-5.4 1-11.6 6.9-11.6 3.4 0 5.8 1.9 6.9 3.8 1.1-1.9 3.5-3.8 6.9-3.8 5.9 0 9.3 6.2 6.9 11.6C162 109.6 150 117 150 117z"/>
+      </svg>
+    </div>
+  </div>
+  <div class="press">
+    <button id="abtn" aria-label="打开这封信">A</button>
+    <span>按 A 打开</span>
+  </div>
+</div>
+
+<style>
+main{padding:calc(env(safe-area-inset-top) + 20px) 12px calc(env(safe-area-inset-bottom) + 56px)}
+.letter{max-width:680px;margin:0 auto;background:var(--paper);border-radius:18px;padding:34px 22px 30px;box-shadow:0 24px 60px rgba(0,0,40,.35);position:relative}
+@media(min-width:600px){main{padding-top:56px}.letter{padding:56px 56px 44px}}
+.stamp{position:absolute;top:-14px;right:18px;background:var(--red);color:#fff;font-size:22px;line-height:1;padding:9px 14px 7px;border-radius:6px;transform:rotate(6deg);box-shadow:0 6px 14px rgba(0,0,0,.2)}
+.letter h2{margin:4px 0 26px;font-size:clamp(25px,6.6vw,36px);line-height:1.4;color:var(--blue)}
+@media (prefers-color-scheme:dark){.letter h2{color:#8ea4ff}}
+.letter p{margin:0 0 1.15em}
+.letter .shout{font-size:clamp(30px,8.5vw,44px);line-height:1.3;color:var(--red);margin:.4em 0 .7em}
+.em{color:var(--red);font-weight:700}
+.box{text-wrap:balance;border:2px dashed var(--red);border-radius:12px;padding:12px 16px;font-size:1.15em;text-align:center;margin:1.2em 0 1.4em!important}
+.quiet{color:var(--mute)}
+hr{border:0;border-top:1px dashed var(--line);margin:1.8em 0}
+.sign{display:flex;justify-content:flex-end;align-items:center;gap:12px;margin-top:30px}
+.sign b{font-size:clamp(34px,9vw,44px);color:var(--ink);font-weight:400}
+.sign svg{width:46px;height:auto;flex:none}
+.ps{font-size:15px;color:var(--mute);margin:18px 0 0!important}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
+.end{text-align:center;color:#fff;opacity:.75;font-size:22px;margin-top:28px}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:11;overflow:hidden}
+#fx span{position:absolute;top:-30px;animation:fall linear forwards;color:var(--red)}
+@keyframes fall{to{transform:translateY(110vh) rotate(var(--r))}}
+</style>
+<div id="fx" aria-hidden="true"></div>
+<main>
+<article class="letter">
+<div class="stamp hand" aria-hidden="true">Happy Birthday</div>
+<h2 class="hand rv">致宇宙无敌最强最可爱最厉害捞捞捞捞捞捞捞捞捞捞捞捞王：</h2>
+
+<p class="rv">当你收到这份礼物的时候，估计你还没过生日。我应该是<span class="em">第一个</span>给你送礼物的！nb吧！没想到吧！意料之外吧！！</p>
+<p class="rv">很遗憾为了不买错，已经提前向你剧透了礼物是什么。争取以后更了解你一些，这样就不用提前问你，也能买到你想要的礼物，给你个大惊喜嘿嘿</p>
+<p class="rv">恭喜你呀，也是快要奔三了嘿嘿嘿嘿嘿，马上我们就是同龄人了哈哈哈哈！</p>
+<p class="rv shout hand">啥都别说了，先亲一口mua～～</p>
+<p class="rv">今年又没能一起过生日，说实话感觉挺遗憾的，我们两个好像都从没有在生日当天给对方过生日。希望明年能一块儿过吧...</p>
+
+<hr class="rv">
+
+<p class="rv">接下来是说感人话的环节：我们谈恋爱的这<span class="em">将近700天</span>，我感觉我成长了很多，也看到你成长了很多，从17岁的少女，长成了快要奔三的老头 👵哈哈哈哈哈哈哈哈哈！又被我晃了一下吧！</p>
+<p class="rv">我记得我们刚开始相处的时候，我们老是起冲突，现在能相处的这么融洽，真的很感恩。我之前计划要给你写信有很多想跟你说的，希望你改变的。但是现在发现好像我们两个挺好的，也就没那么多想说的了，这是好事儿呀！</p>
+<p class="rv">哦，不过，你快奔三了哈哈哈哈，下次发生冲突不许再冷暴力我了！我以前觉得自己害怕热暴力，觉得冷暴力无所谓。可是遇见你以后我才知道，我不是不害怕冷暴力，我只是觉得，被我不在乎的人冷暴力无所谓。现在我才知道被我深爱的人冷暴力，比热暴力可怕1万倍。所以，<span class="em">你！不许！冷暴力我！听到了吗！！</span>我知道你又要说些p话，什么啊～～可是我就喜欢冷暴力（音调上扬）～～～</p>
+<p class="rv box">但是，不可以🙅，我拒绝冷暴力</p>
+<p class="rv">我们在宜昌的那天晚上，我真的感觉很绝望（说绝望真的一点都不夸张，就是有一种深深的无力感，想死），我小时候偷玩游戏被我妈发现要打我200大板都没有这么绝望 👉👈 真的。我已经有很多年没有这种感受了，我老爸走了以后我一直觉得我变得有点感情淡漠，已经能看淡一切，对什么事情都没什么情绪波动，但我现在发现不是的，我还是特别害怕失去我爱的人</p>
+<p class="rv">所以呀，siu捞捞～～ 你要茁壮成长～～ <span class="em">好好打游戏，天天向上！</span></p>
+
+<div class="sign rv">
+  <svg viewBox="0 0 64 44" aria-hidden="true"><path d="M16 6h32c8 0 12 6 14 16s2 18-4 20-10-6-14-10H20c-4 4-8 12-14 10S0 32 2 22 8 6 16 6z" fill="none" stroke="currentColor" stroke-width="2.5" opacity=".55"/><circle cx="44" cy="18" r="3" fill="#3cb043"/><circle cx="50" cy="13" r="2.4" fill="#ff5b3a"/><path d="M18 14v10M13 19h10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" opacity=".55"/></svg>
+  <b class="hand">蔡恩光</b>
+</div>
+<p class="ps rv">ps. 地址是找谈老师要的</p>
+</article>
+<div class="end latin">♥ Player 1 → Player 2</div>
+</main>
+
+<script>
+{
+  const d=document.documentElement;
+  d.classList.add('js');
+  const cover=document.getElementById('cover');
+  const btn=document.getElementById('abtn');
+  const fx=document.getElementById('fx');
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.body.style.overflow='hidden';
+
+  const io=('IntersectionObserver' in window)?new IntersectionObserver(es=>{
+    for(const e of es){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}
+  },{rootMargin:'0px 0px -8% 0px'}):null;
+  const items=document.querySelectorAll('.rv');
+
+  function rain(){
+    if(reduce) return;
+    const ch=['♥','♥','♥','mua','✦','♥'];
+    for(let i=0;i<20;i++){
+      const s=document.createElement('span');
+      s.textContent=ch[i%ch.length];
+      s.style.left=(Math.random()*100)+'vw';
+      s.style.fontSize=(14+Math.random()*20)+'px';
+      s.style.setProperty('--r',(Math.random()*120-60)+'deg');
+      s.style.animationDuration=(2.6+Math.random()*2.4)+'s';
+      s.style.animationDelay=(Math.random()*1.4)+'s';
+      if(i%3===0) s.style.color='#fff';
+      fx.appendChild(s);
+      setTimeout(()=>s.remove(),6500);
+    }
+  }
+
+  function open(){
+    if(cover.classList.contains('gone')) return;
+    if(navigator.vibrate){try{navigator.vibrate(30)}catch(e){}}
+    cover.classList.add('gone');
+    document.body.style.overflow='';
+    setTimeout(()=>{
+      rain();
+      if(io){items.forEach(el=>io.observe(el))}else{items.forEach(el=>el.classList.add('in'))}
+    },900);
+    setTimeout(()=>{cover.style.display='none'},1700);
+  }
+  btn.addEventListener('click',open);
+  document.addEventListener('keydown',e=>{if(e.key==='a'||e.key==='A'||e.key==='Enter')open()});
+}
+</script>
+</body>
+</html>
